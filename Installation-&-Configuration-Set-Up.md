@@ -10,6 +10,8 @@
     1. `sudo mkdir -p /data/jsons`
     1. `sudo chown -R $USER /data/jsons`
     1. [in macOS] `scp -i ~/<your path to key here>/<keyname here>.pem ~/<your path to dataset here>/<dataset filename here> ubuntu@<public DNS of instance>:/data/jsons`
+1. Import the dataset files:
+    1. `mongoimport --db graffitiDB --collection <yourcollectionhere> --type json --file /data/jsons/<dataset filename here>`
 1. To keep from timing out, do:
     1. `sudo vim /etc/ssh/sshd_config`
     1.  Add to the bottom `ClientAliveInterval 60` 
