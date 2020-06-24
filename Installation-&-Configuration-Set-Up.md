@@ -4,8 +4,9 @@
     1. `chmod 400 geoycsb_key_1.pem`
 1. SSH into the instance with `ssh -i <key-pair name>.pem ubuntu@<public DNS of instance>`
 1. Inside the instance, install mongodb: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/ , https://docs.mongodb.com/guides/server/install/
-1. `sudo mkdir -p /data/db`
-1. `sudo chown -R $USER /data/db`
+1. Make database directories. Use an easy naming convention, because you'll be making a lot of these...
+    1. `sudo mkdir -p /data/shard01S1`
+    1. `sudo chown -R $USER /data/shard01S1`
 1. To add dataset files, do the following commands:
     1. `sudo mkdir -p /data/jsons`
     1. `sudo chown -R $USER /data/jsons`
