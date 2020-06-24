@@ -26,6 +26,8 @@ On one node:
 
 `mongo --port 27020`
 
+Repeat for all n shards.
+
 * Change `--dbpath` and `--port` as necessary.
 
 ### Mongos
