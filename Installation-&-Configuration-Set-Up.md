@@ -43,7 +43,7 @@
     1. Add:
        `session required        pam_limits.so`
     1. Reboot
-1. You may also have to modify your sysctl.conf configurations if your AWS is Linux. This can vary depending on your setup. You can check out these links: 
+1. You most likely also have to modify your sysctl.conf configurations if your AWS is Linux. This can vary depending on your setup. You can check out these links: 
     * https://severalnines.com/database-blog/optimizing-your-linux-environment-mongodb 
     * https://www.percona.com/blog/2016/08/12/tuning-linux-for-mongodb/ 
 
