@@ -33,6 +33,12 @@ On one node:
 
 * Change port #s as necessary. Use configSet ports.
 
+To add indexes:
+
+* `db.incidents.createIndex( {geometry: "2dsphere"} )`
+
+* `db.buildings.createIndex( {geometry: "2dsphere"} )`
+
 To add shard:
 
 * `sh.addShard( "shard01/<ALL ips:port#>" )`
@@ -40,4 +46,4 @@ To add shard:
 Other helpful diagnostic commands run on terminal:
 
 * `mongostat 5 -o='host,query,conn,set,time' --discover`
- 
+
